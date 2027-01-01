@@ -4,5 +4,5 @@ Static site for GitHub Pages. Each page is a folder with an `index.html`; shared
 
 - To change text, edit the page's `index.html`.
 - To swap the portrait, replace the image in `index.html` (hero section) with a file in `assets/`.
-- Photos currently load from the old Wix media server; copy them into `assets/` before closing the Wix account.
+- Photos are in `assets/img/`.
 - `CNAME` points GitHub Pages at liorarbel.com.
