@@ -7,7 +7,7 @@
       e.preventDefault();
       img.src=a.getAttribute('href');
       var fc=a.parentNode.querySelector('figcaption');
-      img.alt=fc?fc.textContent:''; cap.textContent=img.alt;
+      var ai=a.querySelector('img');img.alt=fc?fc.textContent:(ai?ai.alt:''); cap.textContent=img.alt;
       box.hidden=false; document.body.style.overflow='hidden';
     });
   });
